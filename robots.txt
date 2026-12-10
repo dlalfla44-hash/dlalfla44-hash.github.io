@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dlalfla44-hash.github.io/kantavil-edition/sitemap.xml
