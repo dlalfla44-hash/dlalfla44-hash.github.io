@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://dlalfla44-hash.github.io/kantavil-edition/sitemap.xml
+Sitemap: https://dlalfla44-hash.github.io/sinpung-thefirst/sitemap.xml
